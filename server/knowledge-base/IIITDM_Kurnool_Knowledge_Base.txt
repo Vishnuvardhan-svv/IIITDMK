@@ -1,0 +1,345 @@
+IIITDM KURNOOL — INSTITUTE KNOWLEDGE BASE
+Last reviewed: 25 December 2026
+Primary official website: https://iiitk.ac.in/
+Admissions website: https://admissions.iiitk.ac.in/
+
+IMPORTANT DATA NOTE
+This knowledge base is compiled from the official IIITDM Kurnool website and official institute documents available at the time of review. Where the institute does not publish a figure or where information changes by admission year, this file says so instead of guessing. Fees, admissions notices, programme availability, hostel arrangements and placement figures must be checked against the latest official notices before making decisions.
+
+ABOUT THE INSTITUTE
+The Indian Institute of Information Technology Design and Manufacturing Kurnool (IIITDM Kurnool / IIITDMK) is an autonomous Centrally Funded Technical Institution under the Ministry of Education, Government of India.
+The institute was announced in 2014 following the Institutes of Information Technology Act, 2014. Academic activities began in August 2015 with support from the mentor institute, IIITDM Kancheepuram. IIITDM Kurnool was accorded the status of an Institute of National Importance through an amendment to the IIIT Act on 3 August 2017.
+The institute focuses on Information Technology-enabled Design and Manufacturing, engineering education, interdisciplinary learning, research, innovation, product development and practical problem-solving.
+The permanent campus is located on Jagannathagattu Hill, Dinnedevarapadu Village, Kurnool, Andhra Pradesh. The Government of Andhra Pradesh allocated approximately 151 acres for the institute.
+The institute's academic approach emphasizes experiential learning, practical work, product-oriented education, projects and design/manufacturing applications. The curriculum introduced from Academic Year 2024-25 is described by the institute as aligned with NEP-2020 and includes practicum/project-based learning.
+
+OFFICIAL INSTITUTE LINKS
+Main website: https://iiitk.ac.in/
+About the institute: https://iiitk.ac.in/About-IIITDM-Kurnool/page
+Overview: https://iiitk.ac.in/Overview/page
+Undergraduate programmes and admissions: https://iiitk.ac.in/Undergraduate/page
+Postgraduate programmes: https://iiitk.ac.in/Postgraduate/page
+Admissions portal: https://admissions.iiitk.ac.in/
+Fee structure: https://iiitk.ac.in/Fee-Structure/page
+Scholarships: https://scholarship.iiitk.ac.in/
+Academic calendar: https://iiitk.ac.in/Academic-Calendar/page
+Training and placements: https://iiitk.ac.in/Training-and-Placement-Cell/page
+Placement statistics: https://iiitk.ac.in/Placement-Statistics/page
+Contact: https://iiitk.ac.in/Contact-Us/page
+Cultural events: https://iiitk.ac.in/Cultural-Events/page
+Telephone directory: https://www.td.iiitk.ac.in/
+
+COURSES AND PROGRAMMES OFFERED
+
+UNDERGRADUATE PROGRAMMES
+The institute's undergraduate page lists the following four-year B.Tech programmes:
+1. B.Tech Computer Science and Engineering (CSE) — 4 years.
+2. B.Tech Artificial Intelligence and Data Science (AI&DS) — 4 years.
+3. B.Tech Electronics and Communication Engineering (ECE), with specialization in Design and Manufacturing — 4 years.
+4. B.Tech Mechanical Engineering (ME), with specialization in Design and Manufacturing — 4 years.
+
+B.TECH AND M.TECH DUAL-DEGREE PROGRAMMES
+The undergraduate admissions page also lists five-year integrated B.Tech and M.Tech dual-degree programmes in:
+1. Computer Science and Engineering.
+2. Electronics and Communication Engineering.
+3. Mechanical Engineering.
+The exact current intake, curriculum and admission availability should be checked in the admission-year brochure and JoSAA/CSAB seat matrix.
+
+POSTGRADUATE PROGRAMMES
+The institute offers M.Tech programmes. The official placement page lists these areas:
+1. Computer Science and Engineering.
+2. Artificial Intelligence and Data Science.
+3. Cyber Security.
+4. VLSI and Embedded Systems.
+5. Drones and IoT.
+6. Smart Manufacturing.
+7. Robotics and Automation.
+Programme names and the number of active specializations can vary by admission cycle. The current PG admissions portal and brochure should be treated as authoritative.
+
+DOCTORAL PROGRAMMES
+Ph.D. programmes are offered in engineering and science disciplines. The institute's official pages identify research areas/departments including:
+- Computer Science and Engineering.
+- Electronics and Communication Engineering / Electronics Engineering.
+- Mechanical Engineering.
+- Mathematics.
+- Physics.
+- Other interdisciplinary and emerging research areas announced in individual Ph.D. admission notifications.
+Ph.D. admission may be full-time or part-time depending on the notification and eligibility conditions.
+
+ACADEMIC DEPARTMENTS
+The institute website identifies the following academic departments:
+- Department of Computer Science and Engineering.
+- Department of Electronics and Communication Engineering.
+- Department of Mechanical Engineering.
+- Department of Sciences, including Mathematics, Physics and English.
+Department pages:
+CSE: https://iiitk.ac.in/Computer-Science-and-Engineering/page
+ECE: https://iiitk.ac.in/Electronics-and-Communication-Engineering/page
+Mechanical Engineering: https://iiitk.ac.in/Academics/Mechanical-Engineering/page
+
+ACADEMIC APPROACH AND LEARNING
+The institute emphasizes interdisciplinary engineering education, experiential learning, design thinking, manufacturing-oriented problem-solving and modern information-science tools.
+The B.Tech curriculum revised from Academic Year 2024-25 emphasizes practical, product-oriented and project-based learning. Practicum and project work allow students to apply concepts and develop solutions to real-world problems.
+Students may participate in faculty-guided research and development projects addressing industrial and engineering challenges.
+For course-wise subjects, credits, electives and semester structure, refer to the official curricula and syllabi page linked from the Academics menu on the institute website.
+
+ADMISSIONS PROCESS
+
+B.TECH ADMISSIONS
+B.Tech admissions are conducted through the national engineering admission process, primarily JoSAA and CSAB counselling, based on JEE Main performance and the applicable eligibility rules.
+The institute's official placement page states that undergraduate admissions are through competitive JEE examinations.
+Applicants should:
+1. Appear for JEE Main in the relevant admission year.
+2. Meet the eligibility and subject requirements published for that year.
+3. Register for JoSAA counselling and/or CSAB special rounds, as applicable.
+4. Select IIITDM Kurnool and eligible programmes in the choice-filling process.
+5. Complete seat acceptance, fee payment, document verification and physical reporting according to the official schedule.
+There is no basis in the official information reviewed for describing B.Tech admission as a management-quota process. Applicants should follow only JoSAA/CSAB and official institute notices.
+
+DUAL-DEGREE ADMISSIONS
+The five-year B.Tech-M.Tech dual-degree options are listed on the undergraduate admissions page. The admission route, seat matrix and eligibility must be verified in the current JoSAA/CSAB seat matrix and institute admission brochure.
+
+M.TECH ADMISSIONS
+M.Tech admissions may be through CCMT for eligible GATE-qualified candidates and/or institute-specific self-financed programme notifications, depending on the specialization and admission year.
+The institute fee page distinguishes CCMT-admitted M.Tech and self-finance M.Tech fee categories. Applicants must check the current PG admission notification for accepted qualifications, GATE requirements, selection procedure, seat availability and deadlines.
+
+PH.D. ADMISSIONS
+Ph.D. admissions are announced through institute notifications. Eligibility, accepted qualifying examinations, shortlisting, written tests/interviews, research areas, application deadlines and mode of study are specified in each notification.
+Admissions portal: https://admissions.iiitk.ac.in/
+
+ADMISSION DATES
+Application dates, counselling schedules, reporting dates and semester commencement dates change every year. Do not rely on fixed dates from older brochures. Check:
+- JoSAA: https://josaa.nic.in/
+- CSAB: https://csab.nic.in/
+- IIITDM Kurnool admissions: https://admissions.iiitk.ac.in/
+- Official academic calendar: https://iiitk.ac.in/Academic-Calendar/page
+
+FEE STRUCTURE — B.TECH, ACADEMIC YEAR 2026-27
+The official B.Tech fee document dated 4 June 2026 gives the following semester-wise amounts. These figures are for the 2026-27 academic year and may change in later years.
+
+TUITION FEE
+- Open and OBC category: Rs. 95,000 per semester.
+- SC/ST/PwD: full tuition fee waiver as stated in the official fee document and Government of India directives.
+
+OTHER FEES PER SEMESTER
+- Internet and ICT fee: Rs. 1,200.
+- Library fee: Rs. 1,000.
+- Student Activity Centre fee: Rs. 1,200.
+- Examination fee: Rs. 400.
+- Medical insurance and Primary Health Centre fee: Rs. 2,000.
+- Sports fee: Rs. 1,500.
+- Total other fees: Rs. 7,300 per semester.
+
+ONE-TIME FEES AT FIRST SEMESTER
+- Admission fee (registration, certificate, ID card, convocation and alumni association): Rs. 5,500.
+- Refundable caution money: Rs. 4,000.
+- Institute development fee: Rs. 7,500.
+- Professional society fee (IEEE, IE, ACM, etc.): Rs. 2,000.
+- Total one-time fees: Rs. 19,000.
+
+HOSTEL FEES PER SEMESTER
+- Hostel admission fee: Rs. 500.
+- Hostel seat rent: Rs. 3,500.
+- Hostel maintenance charges: Rs. 9,500.
+- Hostel development fee: Rs. 1,000.
+- Dining charges advance: Rs. 17,000.
+- Total hostel fee shown: Rs. 31,500 per semester.
+
+GRAND TOTALS SHOWN IN THE OFFICIAL 2026-27 FEE DOCUMENT
+- First semester, Open/OBC including hostel and one-time charges: Rs. 1,52,800.
+- First semester, SC/ST/PwD including hostel and one-time charges: Rs. 57,800.
+- Later semesters (II, IV, VI and VIII), Open/OBC including hostel: Rs. 1,33,800.
+- Later semesters (II, IV, VI and VIII), SC/ST/PwD including hostel: Rs. 38,800.
+- Odd semesters III, V and VII: the document also lists totals of Rs. 1,33,800 for Open/OBC and Rs. 38,800 for SC/ST/PwD.
+Important: The official document notes that other fees may vary semester-wise and dining advance may change depending on the mess contract. Confirm the applicable category, hostel status and payment instructions in the latest fee circular before paying.
+Official fee page: https://iiitk.ac.in/Fee-Structure/page
+
+SCHOLARSHIPS AND FINANCIAL ASSISTANCE
+IIITDM Kurnool provides information about central, state-level and private scholarship schemes through its scholarship portal.
+- Full tuition fee waiver is provided to admitted SC, ST and PwD students as stated on the undergraduate admissions page and applicable Government of India directives.
+- Central government scholarships are available for eligible students through the National Scholarship Portal.
+- State scholarship schemes may be available depending on domicile, category, income and other scheme-specific conditions.
+- The scholarship portal lists schemes for students from several states and private scholarship programmes.
+- The portal includes information about the PM-Vidyalaxmi educational loan scheme.
+- Scholarship eligibility, income limits, required documents, renewal conditions and benefits depend on the individual scheme. Students should verify directly with the scholarship portal and relevant government portal.
+Scholarship portal: https://scholarship.iiitk.ac.in/
+National Scholarship Portal: https://scholarships.gov.in/
+PM-Vidyalaxmi: https://pmvidyalaxmi.co.in/
+
+PLACEMENTS AND CAREER DEVELOPMENT
+The institute has a Training and Placement Cell that coordinates recruitment activities and supports student career preparation.
+The placement cell organizes training sessions, workshops, guest lectures and seminars. It coordinates company presentations, written tests, group discussions, interviews and online assessments. Students also participate in research and development projects guided by faculty mentors.
+The placement cell asks recruiting organizations to share job profiles, required skills and approximate CTC so that recruitment schedules can be coordinated.
+
+PLACEMENT STATISTICS — ACADEMIC YEAR 2024-25
+The official placement statistics page links a 2024-25 placement report. The report lists:
+- Average package received: Rs. 7.64 LPA.
+- Highest package listed: Rs. 22 LPA.
+- Companies/organizations in the published offer list include Infosys, Musigma, Atlas (Hugosave), MBIT Wireless, Skill Hacc, Internsup, PharmEasy, NEIPL, Apollo 24*7, Decover.ai, MAQ Software, Tooliqa Innovations, Minfy Technologies, Corizo, Academor, TCS-INI and others.
+The report includes an entry described as a post-doctoral researcher with a package of Rs. 22 LPA. It also lists a Decover.ai entry as 35K+ PPO; this is not presented as a conventional annual CTC figure in the same way as the LPA entries.
+Use the official report for the full company-wise list and interpretation. Do not assume every listed organization is a conventional full-time placement.
+
+PLACEMENT STATISTICS — ACADEMIC YEAR 2023-24
+The official 2023-24 report states:
+- Students registered for placements: 100.
+- Offers received: 71.
+- Students placed: 59.
+- Percentage of students placed: 59%.
+- Average package received: Rs. 8.2 LPA.
+- Highest package: Rs. 32.5 LPA.
+Companies listed include Zycus, Pega Systems, MosChip, DeltaX, Corizo, Google, Skolar, TCS, ORI, Infosys, Generation Next Yuga Solutions, Gate Corpus, Goal 10X, ExcelR, MAQ Software, Mu-Sigma, OJAS, Mahindra & Mahindra, Flipkart, Capgemini, AM/NS India and Xtrans.
+These are year-specific figures and should not be mixed with other batches or years.
+
+CURRENT PLACEMENT DATA
+The official placement statistics page also lists 2025-26 as ongoing. Ongoing figures can change and should not be treated as final annual results.
+Official placement statistics: https://iiitk.ac.in/Placement-Statistics/page
+Training and Placement Cell: https://iiitk.ac.in/Training-and-Placement-Cell/page
+
+CAMPUS AND FACILITIES
+The institute is located on Jagannathagattu Hill in Kurnool, Andhra Pradesh.
+The official undergraduate page identifies the following facilities:
+- Dedicated laboratories.
+- Central library.
+- Air-conditioned classrooms.
+- Sports facilities including cricket, basketball, badminton, table tennis, volleyball, football and tennis.
+- Gymnasium.
+- Modern indoor stadium.
+- Health Centre with a doctor and pharmaceutical assistant available on campus.
+- SBI branch.
+- Canara Bank kiosk.
+- Indian Post Office within the campus.
+- 24-hour ATM.
+- Supermarket.
+- Food stalls and cafeteria.
+The institute website also provides a Central Library link and a campus gallery. For current availability, timings and hostel-specific details, consult the institute's official notices and administration.
+
+HOSTEL AND STUDENT LIFE
+Hostel accommodation and mess arrangements are administered by the institute and may be updated as campus infrastructure changes. The 2026-27 B.Tech fee document lists hostel admission, seat rent, maintenance, development and dining-advance charges.
+Room type, hostel allocation, mess menu, dining charges, guest rules, transport and current hostel arrangements should be confirmed with the hostel administration for the relevant academic year.
+Do not assume that older notices describing temporary off-campus hostel accommodation remain current.
+
+SPORTS AND RECREATION
+Facilities listed by the institute include cricket, basketball, badminton, table tennis, volleyball, football and tennis, along with a gymnasium and indoor stadium.
+The applicable sports fee is included in the B.Tech semester fee schedule as a separate item.
+
+EVENTS, CLUBS AND STUDENT ACTIVITIES
+The official website has sections for cultural events, workshops, NSS and institute newsletters.
+SOLASTA 2K19 is documented on the institute's cultural events page as an annual techno-cultural fest organized by the student community. It included technical and non-technical inter-college activities and aimed to showcase creativity and technical skills.
+The institute has also documented Women's Day and Independence Day celebrations.
+The website lists NSS activities and workshops. Event names, dates, club rosters and annual schedules can change. The SOLASTA 2K19 page is historical evidence and should not be used to claim that the same event format or date is confirmed for the current year.
+Cultural events page: https://iiitk.ac.in/Cultural-Events/page
+
+FACULTY AND RESEARCH
+IIITDM Kurnool has academic departments in CSE, ECE, Mechanical Engineering and Sciences. Faculty members guide teaching, student projects and research activities.
+The institute's official Training and Placement Cell page emphasizes faculty-guided real-world R&D projects.
+Faculty names, designations, qualifications, research interests and contact details should be taken from the current department pages and official telephone directory. This knowledge base intentionally does not invent individual faculty biographies or unsupported claims about degrees, previous employers or publication counts.
+Faculty and staff directory: https://www.td.iiitk.ac.in/
+Research projects: use the Research menu on https://iiitk.ac.in/
+Department pages are linked in the Academic Departments section above.
+
+RESEARCH AREAS
+The institute's published programme and research information covers areas such as:
+- Artificial Intelligence and Machine Learning.
+- Data Science and Analytics.
+- Computer Science and Engineering.
+- Electronics and Communication Engineering.
+- VLSI and Embedded Systems.
+- Cyber Security.
+- Internet of Things (IoT).
+- Drones and drone technology.
+- Robotics and Automation.
+- Smart Manufacturing.
+- Design and Manufacturing.
+- Mathematics and Physics.
+Specific research projects, funded initiatives, laboratories and current research openings should be verified from official research pages and faculty profiles.
+
+CONTACT INFORMATION
+Institute: Indian Institute of Information Technology Design and Manufacturing, Kurnool (IIITDM Kurnool).
+Address: Jagannathagattu Hill, Dinnedevarapadu Village, Kurnool – 518008, Andhra Pradesh, India.
+Office phone: 08518-289114.
+Admissions phone: 08518-289121.
+Academics phone: 08518-289111.
+Administration phone: 08518-289113.
+Finance and Accounts phone: 08518-289112.
+Purchase and Stores phone: 08518-289115.
+Estate Section phone: 08518-289116.
+Placements phone: 08518-289128.
+General email: office@iiitk.ac.in.
+Official contact page lists working hours as Monday to Friday, 9:00 AM to 5:30 PM.
+The institute's older footer also displays office hours as 9:00 AM to 5:45 PM. For practical visits, call ahead and follow the current contact-page timings.
+Contact page: https://iiitk.ac.in/Contact-Us/page
+
+HOW TO REACH THE CAMPUS
+The campus is at Dinnedevarapadu Village on Jagannathagattu Hill, Kurnool.
+The official contact page states that the campus is approximately 12 km from Kurnool Railway Station and about 3 km from G. Pulla Reddy Engineering College.
+The institute page identifies C-Camp, G. Pulla Reddy Engineering College and Jagannathagattu Temple as landmarks.
+Travel time and auto fares vary; confirm local transport availability before travelling.
+
+FREQUENTLY ASKED QUESTIONS
+
+Q: What is IIITDM Kurnool?
+A: IIITDM Kurnool is an Institute of National Importance under the Ministry of Education, Government of India, focused on information technology-enabled design, manufacturing, engineering education and research.
+
+Q: Where is IIITDM Kurnool located?
+A: It is located at Jagannathagattu Hill, Dinnedevarapadu Village, Kurnool, Andhra Pradesh – 518008.
+
+Q: When was IIITDM Kurnool established?
+A: It was announced in 2014, began academic operations in 2015, and received Institute of National Importance status in 2017.
+
+Q: Which B.Tech branches are offered?
+A: Computer Science and Engineering, Artificial Intelligence and Data Science, Electronics and Communication Engineering with Design and Manufacturing specialization, and Mechanical Engineering with Design and Manufacturing specialization.
+
+Q: Does IIITDM Kurnool offer dual-degree programmes?
+A: Yes. The undergraduate page lists five-year B.Tech-M.Tech dual-degree programmes in CSE, ECE and Mechanical Engineering. Check the current admission-year seat matrix for availability.
+
+Q: How can I get admission to B.Tech?
+A: Through the JEE Main-based JoSAA and/or CSAB counselling process, subject to the current year's eligibility and seat-allocation rules.
+
+Q: Does the institute offer management-quota B.Tech seats?
+A: The official information reviewed describes JEE-based JoSAA/CSAB admissions. It does not establish a management-quota route.
+
+Q: What is the B.Tech fee?
+A: For AY 2026-27, the official fee document lists Rs. 95,000 tuition per semester for Open/OBC students, plus other fees and applicable hostel charges. First-semester and later-semester totals are detailed in the Fee Structure section of this knowledge base. Check the current circular before payment.
+
+Q: Are tuition fee waivers available?
+A: The official undergraduate page states a full tuition fee waiver for admitted SC, ST and PwD students, subject to applicable rules. Other central, state and private scholarships are also listed on the scholarship portal.
+
+Q: What was the highest package in 2024-25?
+A: The official 2024-25 placement report lists Rs. 22 LPA as the highest package.
+
+Q: What was the average package in 2024-25?
+A: The official 2024-25 placement report lists Rs. 7.64 LPA.
+
+Q: What was the highest package in 2023-24?
+A: The official 2023-24 placement report lists Rs. 32.5 LPA.
+
+Q: Does the campus have sports facilities?
+A: Yes. The official undergraduate page lists cricket, basketball, badminton, table tennis, volleyball, football and tennis facilities, along with a gymnasium and indoor stadium.
+
+Q: Is there a health centre on campus?
+A: Yes. The official undergraduate page lists a Health Centre with a doctor and pharmaceutical assistant available on campus.
+
+Q: What is the institute's contact email?
+A: office@iiitk.ac.in.
+
+Q: What is the admissions phone number?
+A: 08518-289121.
+
+Q: Where can I find current admission dates and notices?
+A: Check https://admissions.iiitk.ac.in/, https://iiitk.ac.in/Undergraduate/page and the relevant JoSAA/CSAB or PG admission portal.
+
+SOURCE AND VERIFICATION NOTES
+1. Institute history, status and location: https://iiitk.ac.in/About-IIITDM-Kurnool/page
+2. B.Tech programmes, dual-degree programmes, infrastructure and tuition waiver: https://iiitk.ac.in/Undergraduate/page
+3. PG programmes: https://iiitk.ac.in/Postgraduate/page
+4. 2026-27 B.Tech fees: official PDF linked from https://iiitk.ac.in/Fee-Structure/page
+5. Scholarships: https://scholarship.iiitk.ac.in/
+6. Placement process: https://iiitk.ac.in/Training-and-Placement-Cell/page
+7. Year-wise placements: https://iiitk.ac.in/Placement-Statistics/page
+8. 2023-24 and 2024-25 placement reports: linked from the placement statistics page.
+9. Campus facilities and admission process: https://iiitk.ac.in/Undergraduate/page
+10. Cultural events: https://iiitk.ac.in/Cultural-Events/page
+11. Contact details and directions: https://iiitk.ac.in/Contact-Us/page
+12. Academic calendar: https://iiitk.ac.in/Academic-Calendar/page
+
+END OF KNOWLEDGE BASE

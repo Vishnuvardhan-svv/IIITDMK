@@ -1,0 +1,12 @@
+node_modules/
+**/node_modules/
+.env
+.env.*
+**/.env
+**/.env.*
+client/dist/
+**/dist/
+.vercel/
+**/.vercel/
+*.log
+.DS_Store
